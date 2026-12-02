@@ -1,0 +1,300 @@
+{
+  "fetchedAt": "2026-12-02T23:30:03Z",
+  "source": "CoinGecko Pro API: onchain trending pools (Solana), new pools, coins-markets, top gainers/losers, simple price",
+  "sol": {
+    "price": 70.58,
+    "change24h": -2.87
+  },
+  "btc": {
+    "price": 58950.0,
+    "change24h": -1.13
+  },
+  "universe": {
+    "pools": 20,
+    "totalVolume24h": 59467347.52,
+    "note": "Top trending Solana pools returned by CoinGecko at fetch time."
+  },
+  "categories": [
+    {
+      "id": "rwa",
+      "label": "Tokenized stocks",
+      "short": "RWA",
+      "description": "Shares of real companies, traded as Solana tokens.",
+      "pools": 4,
+      "volume24h": 25365520.12,
+      "share": 0.4265,
+      "medianChange24h": 17.02,
+      "top": [
+        {
+          "name": "BRK.Bx / SOL",
+          "base": "BRK.Bx",
+          "volume24h": 11369449.19,
+          "change24h": 1.54,
+          "reserveUsd": 61220.16,
+          "ageHours": 2092.3
+        },
+        {
+          "name": "Warren / BRK.Bx",
+          "base": "Warren",
+          "volume24h": 8472267.21,
+          "change24h": 2026.67,
+          "reserveUsd": 113306.25,
+          "ageHours": 24.2
+        },
+        {
+          "name": "BUFFETT / BRK.Bx",
+          "base": "BUFFETT",
+          "volume24h": 4031776.58,
+          "change24h": -85.6,
+          "reserveUsd": 18211.57,
+          "ageHours": 24.4
+        }
+      ]
+    },
+    {
+      "id": "meme",
+      "label": "Memecoins",
+      "short": "MEME",
+      "description": "Community coins with no claim on anything real.",
+      "pools": 11,
+      "volume24h": 20278231.85,
+      "share": 0.341,
+      "medianChange24h": -1.75,
+      "top": [
+        {
+          "name": "STONK / SOL",
+          "base": "STONK",
+          "volume24h": 5544909.55,
+          "change24h": 61.5,
+          "reserveUsd": 626091.09,
+          "ageHours": 2700.6
+        },
+        {
+          "name": "STONK / USDC",
+          "base": "STONK",
+          "volume24h": 5032013.05,
+          "change24h": 60.91,
+          "reserveUsd": 226671.33,
+          "ageHours": 1433.5
+        },
+        {
+          "name": "CLAUDIA / SOL",
+          "base": "CLAUDIA",
+          "volume24h": 3019199.92,
+          "change24h": -7.25,
+          "reserveUsd": 530994.33,
+          "ageHours": 1365.8
+        }
+      ]
+    },
+    {
+      "id": "large",
+      "label": "Large caps",
+      "short": "LARGE",
+      "description": "Tokens with a fully-diluted valuation above $100M.",
+      "pools": 3,
+      "volume24h": 7237221.97,
+      "share": 0.1217,
+      "medianChange24h": -1.56,
+      "top": [
+        {
+          "name": "Bonk / USDC",
+          "base": "Bonk",
+          "volume24h": 2815016.53,
+          "change24h": -1.56,
+          "reserveUsd": 195807.98,
+          "ageHours": 5182.4
+        },
+        {
+          "name": "TRUMP / USDC",
+          "base": "TRUMP",
+          "volume24h": 2273902.91,
+          "change24h": -5.89,
+          "reserveUsd": 3545750.67,
+          "ageHours": 16408.6
+        },
+        {
+          "name": "Bonk / SOL",
+          "base": "Bonk",
+          "volume24h": 2148302.53,
+          "change24h": -1.26,
+          "reserveUsd": 213004.51,
+          "ageHours": 5183.5
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "label": "New pools",
+      "short": "NEW",
+      "description": "Pools created in the last 24 hours that are already trending.",
+      "pools": 2,
+      "volume24h": 6586373.58,
+      "share": 0.1108,
+      "medianChange24h": 1009.0,
+      "top": [
+        {
+          "name": "Jellykit / SOL",
+          "base": "Jellykit",
+          "volume24h": 5342307.61,
+          "change24h": 2117.27,
+          "reserveUsd": 67401.2,
+          "ageHours": 15.7
+        },
+        {
+          "name": "BUFFETT / SOL",
+          "base": "BUFFETT",
+          "volume24h": 1244065.97,
+          "change24h": -99.27,
+          "reserveUsd": 2170.45,
+          "ageHours": 21.9
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "short": "OTHER",
+      "description": "Stablecoin pairs and anything unclassified.",
+      "pools": 0,
+      "volume24h": 0,
+      "share": 0.0,
+      "medianChange24h": null,
+      "top": []
+    }
+  ],
+  "topGainers": [
+    {
+      "name": "Jellykit / SOL",
+      "base": "Jellykit",
+      "volume24h": 5342307.61,
+      "change24h": 2117.27,
+      "reserveUsd": 67401.2,
+      "ageHours": 15.7
+    },
+    {
+      "name": "Warren / BRK.Bx",
+      "base": "Warren",
+      "volume24h": 8472267.21,
+      "change24h": 2026.67,
+      "reserveUsd": 113306.25,
+      "ageHours": 24.2
+    },
+    {
+      "name": "JOB / SOL",
+      "base": "JOB",
+      "volume24h": 1708436.64,
+      "change24h": 76.0,
+      "reserveUsd": 288251.23,
+      "ageHours": 868.3
+    },
+    {
+      "name": "STONK / SOL",
+      "base": "STONK",
+      "volume24h": 5544909.55,
+      "change24h": 61.5,
+      "reserveUsd": 626091.09,
+      "ageHours": 2700.6
+    },
+    {
+      "name": "STONK / USDC",
+      "base": "STONK",
+      "volume24h": 5032013.05,
+      "change24h": 60.91,
+      "reserveUsd": 226671.33,
+      "ageHours": 1433.5
+    }
+  ],
+  "topLosers": [
+    {
+      "name": "BUFFETT / SOL",
+      "base": "BUFFETT",
+      "volume24h": 1244065.97,
+      "change24h": -99.27,
+      "reserveUsd": 2170.45,
+      "ageHours": 21.9
+    },
+    {
+      "name": "BUFFETT / BRK.Bx",
+      "base": "BUFFETT",
+      "volume24h": 4031776.58,
+      "change24h": -85.6,
+      "reserveUsd": 18211.57,
+      "ageHours": 24.4
+    },
+    {
+      "name": "JIMMY / SOL",
+      "base": "JIMMY",
+      "volume24h": 230207.18,
+      "change24h": -28.08,
+      "reserveUsd": 43732.23,
+      "ageHours": 218.3
+    },
+    {
+      "name": "mihao / SOL",
+      "base": "mihao",
+      "volume24h": 679164.92,
+      "change24h": -9.05,
+      "reserveUsd": 265180.23,
+      "ageHours": 918.8
+    },
+    {
+      "name": "CLAUDIA / SOL",
+      "base": "CLAUDIA",
+      "volume24h": 3019199.92,
+      "change24h": -7.25,
+      "reserveUsd": 530994.33,
+      "ageHours": 1365.8
+    }
+  ],
+  "newPools": {
+    "count": 20,
+    "volume24h": 5535.28,
+    "latest": [
+      {
+        "name": "NOTHING / PUMP",
+        "volume24h": 15.04,
+        "ageMinutes": 0
+      },
+      {
+        "name": "LMAO / SOL",
+        "volume24h": 1.88,
+        "ageMinutes": 0
+      },
+      {
+        "name": "WEIRDCAT / SOL",
+        "volume24h": 17.21,
+        "ageMinutes": 0
+      },
+      {
+        "name": "wApe / SOL",
+        "volume24h": 1.13,
+        "ageMinutes": 0
+      },
+      {
+        "name": "MineFi / HYPE",
+        "volume24h": 2129.52,
+        "ageMinutes": 0
+      },
+      {
+        "name": "Apu / PEPE",
+        "volume24h": 175.94,
+        "ageMinutes": 0
+      }
+    ]
+  },
+  "globalMovers": {
+    "topGainer": {
+      "name": "Ritual",
+      "symbol": "RITUAL",
+      "change24h": 1031.06,
+      "volume24h": 272500040.92
+    },
+    "topLoser": {
+      "name": "Montra",
+      "symbol": "MONTRA",
+      "change24h": -34.43,
+      "volume24h": 5081172.51
+    }
+  }
+}

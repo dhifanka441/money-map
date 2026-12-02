@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Map — Where is the money moving in Solana's long tail?</title>
+<meta name="description" content="A live map of where the money is moving across Solana's long-tail tokens: tokenized stocks, memecoins, new pools and large caps, from CoinGecko data.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="./">MONEY<span class="gold">MAP</span></a>
+    <div class="topbar-right">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="topbar-text"><span class="topbar-prefix">Solana long tail &middot; </span><span id="updatedAgo">loading&hellip;</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Solana long tail &middot; from CoinGecko data</p>
+    <h1>Where is the money moving<br>in Solana&rsquo;s long tail <span class="gold">right now?</span></h1>
+    <p class="takeaway" id="takeaway">Loading the map&hellip;</p>
+
+    <div class="stats">
+      <div class="stat">
+        <p class="stat-label">Long-tail volume &middot; 24h</p>
+        <p class="stat-value" id="statVolume">&mdash;</p>
+        <p class="stat-sub" id="statPools">&mdash;</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Solana (SOL)</p>
+        <p class="stat-value" id="statSol">&mdash;</p>
+        <p class="stat-sub" id="statSolChg">&mdash;</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Bitcoin (BTC)</p>
+        <p class="stat-value" id="statBtc">&mdash;</p>
+        <p class="stat-sub" id="statBtcChg">&mdash;</p>
+      </div>
+    </div>
+
+    <p class="tape" id="tape" aria-live="polite"></p>
+  </section>
+
+  <section class="map-section" aria-labelledby="mapTitle">
+    <div class="section-head">
+      <h2 id="mapTitle">The money map</h2>
+      <p class="section-sub">Each block is a category of long-tail tokens. Block size is its share of 24h volume; colour is the typical pool&rsquo;s 24h move &mdash; green up, red down.</p>
+    </div>
+    <div class="treemap" id="treemap" role="img" aria-label="Treemap of long-tail volume by category"></div>
+
+    <ul class="key" id="key"></ul>
+  </section>
+
+  <section class="movers" aria-labelledby="moversTitle">
+    <div class="section-head">
+      <h2 id="moversTitle">Top movers</h2>
+      <p class="section-sub">The biggest 24h moves among trending Solana pools with at least $100K of volume.</p>
+    </div>
+    <div class="movers-grid">
+      <div class="movers-col">
+        <h3><span class="arrow up">&#9650;</span> Gainers</h3>
+        <ol class="mover-list" id="gainers"></ol>
+      </div>
+      <div class="movers-col">
+        <h3><span class="arrow down">&#9660;</span> Losers</h3>
+        <ol class="mover-list" id="losers"></ol>
+      </div>
+    </div>
+    <p class="movers-note" id="globalMovers"></p>
+  </section>
+
+  <section class="story" aria-labelledby="storyTitle">
+    <div class="section-head">
+      <h2 id="storyTitle">Where the money went</h2>
+    </div>
+    <p class="story-text" id="storyText">Loading&hellip;</p>
+  </section>
+
+  <section class="how" aria-labelledby="howTitle">
+    <div class="section-head">
+      <h2 id="howTitle">How it is made</h2>
+    </div>
+    <div class="how-grid">
+      <div>
+        <h3>Sources</h3>
+        <p>CoinGecko API: onchain trending pools (Solana), new pools, coins by market cap, top gainers &amp; losers, and simple prices. Data by <a href="https://www.coingecko.com/" rel="noopener">CoinGecko</a>.</p>
+      </div>
+      <div>
+        <h3>What is counted</h3>
+        <p id="countedText">Loading&hellip;</p>
+      </div>
+      <div>
+        <h3>How categories work</h3>
+        <p>Tokenized stocks: either side of the pair is a tokenized share (BRK.Bx, NVDAx, &hellip;). Large caps: base token fully-diluted valuation above $100M. New pools: created in the last 24 hours. The rest are memecoins; stablecoin pairs are &ldquo;Other&rdquo;. Category change is the <em>median</em> 24h change of its pools, because one pool (Warren, +3,561% today) would otherwise dominate a volume-weighted mean.</p>
+      </div>
+      <div>
+        <h3>Freshness</h3>
+        <p id="freshText">Loading&hellip;</p>
+      </div>
+    </div>
+    <p class="disclaimer">Not financial advice. This page shows a snapshot of the pools CoinGecko lists as trending &mdash; not the whole Solana market &mdash; and past moves do not predict future ones.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <p>Money Map &mdash; built for the Superteam Long Tail Hackathon, Analytics track.</p>
+    <p>Data by <a href="https://www.coingecko.com/" rel="noopener">CoinGecko</a>.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
